@@ -1,0 +1,11 @@
+# Never commit secrets
+.env
+*.env
+rclone.conf
+cert.pem
+*.pem
+*.key
+*credentials*
+*secret*
+*tunnel*.json
+config.yml
